@@ -1,0 +1,103 @@
+1. Introduction
+The goal of this task is to develop a small application for managing and visualizing recent
+Earthquake data through which you will obtain hands-on experience in various web
+technologies such as HTTP, REST APIs, JSON parsing, Java, PostgreSQL (or MySQL),
+JavaScript, AJAX, and frontend integration.
+More specifically, you are to implement a web application that will fetch, filter, store and display
+recent earthquake events retrieved from an external public API.
+2. Background
+In this exercise, you will use the following technologies/libraries:
+2.1. HTML and CSS-based design (optional)
+You may implement a simple frontend view using HTML, CSS and Bootstrap (or any frontend
+framework of your choice) to visualize the results.
+2.2. USGS Earthquake REST API
+You should create a REST API that will read earthquake data from the following public
+GeoJSON endpoint:
+https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson
+Endpoint documentation: https://earthquake.usgs.gov/fdsnws/event/1/
+The API returns earthquake events from the last hour in GeoJSON format.
+Each earthquake entry contains multiple fields, but for this assignment, you should extract and
+work with:
+●
+●
+●
+●
+●
+Magnitude (mag)
+Mag type
+Place
+Title
+Time
+●
+You can add additional fields if you want
+Keep in mind that the external API is dynamic and data changes frequently.
+2.3. Web server and database (PostgreSQL)
+A PostgreSQL database is required to store filtered earthquake data from the API
+2.4. Backend Language
+You are required to use:
+●
+Java
+●
+Spring Boot
+2.5. Frontend
+You may use:
+●
+●
+React
+Angular
+●
+Or any frontend framework of your choice
+Bootstrap may be used for styling.
+2.6. Testing
+Basic integration tests for the service layer should be implemented.
+3. Description of Work
+The idea is to provide a REST API whose functionality will be to fetch, filter, store and expose
+recent earthquake data for visualization and basic analysis.
+The data from the external API is dynamic and may change with every request. Your application
+should handle this behavior properly.
+Main functionalities should be:
+1. Provide an implementation for fetching the latest earthquake data from the USGS API.
+2. Parse the GeoJSON response and extract relevant fields (magnitude, place, time,etc.)
+3. Provide an implementation for filtering earthquakes with magnitude greater than 2.0.
+4. Provide an implementation for filtering earthquakes after a defined time.
+5. Automatically delete existing earthquake records before inserting newly fetched and filtered
+data in order to avoid duplicates.
+6. Provide an implementation for deleting a specific earthquake record (optional).
+7. Display the stored earthquake data in a frontend view:
+●
+●
+Table view (Magnitude, Place, Time, etc.)
+Simple map visualization showing earthquake locations (optional)
+Throwing exceptions is on your side — you should handle possible issues such as:
+●
+●
+●
+●
+Invalid or missing fields in the GeoJSON response
+Null values
+API unavailability
+Database errors
+4. Documentation
+At the end of the assignment, please provide brief documentation explaining:
+●
+●
+●
+●
+●
+Project setup instructions
+How to run backend and frontend
+Database configuration steps
+Any assumptions made
+Any optional improvements implemented
+Kindly submit your solution via email to assignment@codeit.mk with the subject line:
+“Interview Assignment 2026 – CODEIT”
+You may host the project on GitHub and provide the repository link in your submission email.
+4. Evaluation
+What we will evaluate in your solution is the following:
+a. Clean coding – are you practicing clean coding standards, design patterns and maintainable
+code.
+b. Tests – are you familiar with writing tests (unit and/or integration tests).
+c. Handling of exceptions.
+d. Project structure – how you structure the API, database layer, backend logic and web
+application.
+GOOD LUCK!!!
